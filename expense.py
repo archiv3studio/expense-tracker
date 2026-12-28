@@ -83,7 +83,8 @@ while True:
     print("1. Add item")
     print("2. Show expenses")
     print("3. Remove item")
-    print("4. Quit")
+    print("4. Remove all items")
+    print("5. Quit")
     choice = input("> ")
 
     if choice == "1":
@@ -93,6 +94,16 @@ while True:
     elif choice == "3":
         remove()
     elif choice == "4":
+        answer = input("Do you want to remove all the items?\nIf so enter yes.\n> ").lower()
+        if answer == "yes":
+             print("Removing all items...")
+             expense = []
+             savejson()
+        elif answer == "":
+            choice = input("You did not enter anything.\n")
+        else:
+            print("Nothing was removed")
+    elif choice == "5":
         savejson()
         break
     elif choice == "":
