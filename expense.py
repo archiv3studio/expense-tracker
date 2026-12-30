@@ -100,7 +100,7 @@ while True:
              expense = []
              savejson()
         elif answer == "":
-            choice = input("You did not enter anything.\n")
+            choice = input("You did not enter anything.\nEnter again to go back to the menu.")
         else:
             print("Nothing was removed")
     elif choice == "5":
