@@ -80,9 +80,8 @@ def show():
         print(f'{e["item"]}: {e["amount"]} x {e["price"]:.2f} = {cost:.2f}')
     print(f"Total: {total:.2f}")
 
-
+show()
 while True:
-    show()
     print("\nexpense tracker")
     print("1. Add item")
     print("2. Show expenses")
