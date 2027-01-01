@@ -15,11 +15,15 @@ def savejson():
 
 
 def loadjson():
-    if os.path.exists(FILE):
-        with open(FILE, "r") as f:
-            return json.load(f)
-    return []
-
+    try:
+        if os.path.exists(FILE):
+            with open(FILE, "r") as f:
+                return json.load(f)
+        return []
+    except json.JSONDecodeError:
+        print ("data was not found.\n starting with a fresh data")
+        expense = []
+        return expense
 
 expense = loadjson()
 
